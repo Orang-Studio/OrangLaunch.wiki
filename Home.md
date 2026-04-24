@@ -1,3 +1,0 @@
-# Start page
-
-# About Page
