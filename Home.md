@@ -6,7 +6,7 @@ Welcome to the wiki for OrangLauncher! This wiki contains everything you need to
 
 ###  Getting Started
 
-- **[User Guide](USER_GUIDE.md)** - Complete beginner's guide
+- **[User Guide](User-Guide.md)** - Complete beginner's guide
   - Installation instructions
   - Creating game profiles
   - Managing instances
@@ -19,22 +19,22 @@ Welcome to the wiki for OrangLauncher! This wiki contains everything you need to
 ## Quick Links
 
 ### For Users
-- [Install OrangLauncher](USER_GUIDE.md#installation)
-- [Create first profile](USER_GUIDE.md#creating-game-profiles)
-- [Install modpacks](USER_GUIDE.md#installing-modpacks)
-- [Troubleshooting](USER_GUIDE.md#troubleshooting)
+- [Install OrangLauncher](User-Guide.md#installation)
+- [Create first profile](User-Guide.md#creating-game-profiles)
+- [Install modpacks](User-Guide.md#installing-modpacks)
+- [Troubleshooting](User-Guide.md#troubleshooting)
 
 ### For Modders
-- [Create custom plugins](MODDING_GUIDE.md#plugin-development)
-- [Mod loader support](MODDING_GUIDE.md#mod-loader-support)
-- [Modrinth integration](MODDING_GUIDE.md#modrinth-integration)
-- [Best practices](MODDING_GUIDE.md#best-practices)
+- [Create custom plugins](Modding.md#plugin-development)
+- [Mod loader support](Modding.md#mod-loader-support)
+- [Modrinth integration](Modding.md#modrinth-integration)
+- [Best practices](Modding.md#best-practices)
 
 ### For Developers
-- [Build from source](BUILD_TUTORIAL.md#build-from-source)
-- [Create Python package](BUILD_TUTORIAL.md#creating-python-package)
-- [Build executable](BUILD_TUTORIAL.md#building-executable)
-- [Distribute on AUR](BUILD_TUTORIAL.md#aur-package-arch-linux)
+- [Build from source](Building.md#build-from-source)
+- [Create Python package](Building.md#creating-python-package)
+- [Build executable](Building.md#building-executable)
+- [Distribute on AUR](Building.md#aur-package-arch-linux)
 
 ---
 
@@ -42,7 +42,7 @@ Welcome to the wiki for OrangLauncher! This wiki contains everything you need to
 
 ### Installation
 **Q: Where can I download OrangLauncher?**  
-A: See [Installation](USER_GUIDE.md#installation) for official download links.
+A: See [Installation](User-Guide.md#installation) for official download links.
 
 **Q: Can I install on Windows?**  
 A: Yes, download from [GitHub Releases](https://github.com/adasjusk/OrangLaunch/releases).
@@ -52,24 +52,24 @@ A: Arch (AUR), and any Linux with Python 3.13*.
 
 ### Usage
 **Q: How do I install mods?**  
-A: See [Managing Instances](USER_GUIDE.md#managing-instances) section.
+A: See [Managing Instances](User-Guide.md#managing-instances) section.
 
 **Q: Can I import modpacks?**  
-A: Yes, see [Installing Modpacks](USER_GUIDE.md#installing-modpacks).
+A: Yes, see [Installing Modpacks](User-Guide.md#installing-modpacks).
 
 **Q: How do I backup saves?**  
-A: See [Managing Instances](USER_GUIDE.md#managing-instances#managing-saves) in User Guide.
+A: See [Managing Instances](User-Guide.md#managing-instances#managing-saves) in User Guide.
 
 ### Modding
 **Q: How do I create a plugin?**  
-A: See [Plugin Development](MODDING_GUIDE.md#plugin-development).
+A: See [Plugin Development](Modding.md#plugin-development).
 
 **Q: What mod loaders are supported?**  
-A: Fabric, Forge, and Quilt. See [Mod Loader Support](MODDING_GUIDE.md#mod-loader-support).
+A: Fabric, Forge, and Quilt. See [Mod Loader Support](Modding.md#mod-loader-support).
 
 ### Development
 **Q: How do I contribute to OrangLauncher?**  
-A: See [Build Tutorial](BUILD_TUTORIAL.md) to compile from source.
+A: See [Build Tutorial](Building.md) to compile from source.
 
 **Q: How do I report bugs?**  
 A: Visit [GitHub Issues](https://github.com/adasjusk/OrangLaunch/issues).
@@ -80,19 +80,19 @@ A: Visit [GitHub Issues](https://github.com/adasjusk/OrangLaunch/issues).
 ## I want to...
 
 **...Install & Use OrangLauncher**  
-→ Start with [User Guide](User_Guide.md)
+→ Start with [User Guide](User-Guide.md)
 
 **...Create a Minecraft modpack**  
-→ Read [Modding Guide](MODDING_GUIDE.md)
+→ Read [Modding Guide](Modding.md)
 
 **...Create a custom plugin**  
-→ See [Plugin Development](MODDING_GUIDE.md#plugin-development)
+→ See [Plugin Development](Modding.md#plugin-development)
 
 **...Build OrangLauncher from source**  
-→ Follow [Build Tutorial](BUILD_TUTORIAL.md)
+→ Follow [Build Tutorial](Building.md)
 
 **...Distribute OrangLauncher**  
-→ See [Distributing](BUILD_TUTORIAL.md#distributing)
+→ See [Distributing](Building.md#distributing)
 
 ---
 
@@ -117,7 +117,7 @@ A: Visit [GitHub Issues](https://github.com/adasjusk/OrangLaunch/issues).
 
 ##  Support
 
-1. **Check FAQ**: See [User Guide FAQ](USER_GUIDE.md#faq)
+1. **Check FAQ**: See [User Guide FAQ](User-Guide.md#faq)
 2. **Search Issues**: Check existing [GitHub Issues](https://github.com/adasjusk/OrangLaunch/issues)
 3. **Read Guide**: Find relevant guide above
 4. **Report Bug**: Create [new issue](https://github.com/adasjusk/OrangLaunch/issues/new)
